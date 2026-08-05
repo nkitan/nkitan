@@ -1,157 +1,482 @@
 # **Ankit Das**
 
-### **🔧 Principal-Grade Site Reliability Engineer | 🦀 Polyglot Systems Architect | 🧠 AI & Deep Learning Engineer**
+### **Systems Software Engineer · Site Reliability Engineer · AI-Native Product Engineer**
 
-Location: Pune, Maharashtra, India  
-Email: ankitdas2k@gmail.com  
-GitHub: github.com/nkitan  
-LinkedIn: linkedin.com/in/ankitdas2k
+📍 Pune, Maharashtra, India
+📧 [ankitdas2k@gmail.com](mailto:ankitdas2k@gmail.com)
+🐙 [github.com/nkitan](https://github.com/nkitan)
+💼 [linkedin.com/in/ankitdas2k](https://linkedin.com/in/ankitdas2k)
 
-## **🚀 Executive Summary**
+---
 
-I serve as a critical infrastructure engineer at the intersection of **Extreme-Scale Distributed Systems**, **Low-Level Systems Programming**, and **Artificial Intelligence**.  
-Currently, I am a **Site Reliability Engineer** at **PhonePe**, creating and maintaining the digital backbone for India's largest fintech platform. I possess a holistic "Full Stack" understanding of software reliability—from tuning kernel parameters on **Ubuntu Pro & RHEL** bare metal clusters to training deep neural networks for computer vision.  
-My appetite for responsibility is demonstrated by my role as the **Primary On-Call** for my organization's Edge Infrastructure and Edge InfoSec, where I actively defend and manage traffic for billions of daily transactions across diverse verticals including Fintech, Stock Trading, and Hyperlocal Logistics.
+## **About Me**
 
-## **🏛️ Engineering at Nation-Scale: Operational Impact**
+I'm a **Systems Software Engineer and Site Reliability Engineer** with **4+ years of experience** building and operating highly available distributed systems.
 
-I operate within a lean, elite team responsible for the reliability and uptime of an ecosystem that powers a significant portion of India's digital economy.
+At **PhonePe**, I work on infrastructure responsible for handling **1.4M+ QPS** and supporting systems serving roughly **60% of India's UPI transaction volume**. My work spans edge traffic infrastructure, distributed configuration management, CDN/DNS automation, workflow engines, observability, incident response, and AI-assisted operations.
 
-### **📊 The Scale of Responsibility**
+My engineering interests sit at the intersection of:
 
-* **User Base:** Supporting over **600 Million Registered Users**.  
-* **Transaction Volume:** Handling **33 Crore (330+ Million)** daily transactions.  
-* **Financial Impact:** Managing critical systems responsible for an Annualized Total Payment Value (TPV) of **INR 150 Lakh Crore** (as of March 2025).  
-* **Ecosystem Coverage:**  
-  * **PhonePe (Fintech):** UPI, Wallet, and Banking integrations.  
-  * **Indus AppStore:** A localized Android app store platform.  
-  * **Share.market:** A real-time stock market trading platform.  
-  * **Pincode:** A hyperlocal delivery and logistics platform.
+* **Distributed systems and infrastructure**
+* **Systems programming**
+* **Site reliability engineering**
+* **AI agents and autonomous systems**
+* **Local-first AI**
+* **Developer and operations tooling**
+* **High-performance backend systems**
 
-## **💼 Professional Experience**
+I primarily work with **Python, Rust, C/C++, TypeScript, Linux, PostgreSQL, NGINX, Prometheus, and modern LLM infrastructure**.
 
-### **Site Reliability Engineer | [PhonePe Pvt Ltd](https://www.phonepe.com/)**
+I also build end-to-end products outside work—from browser-native AI inference and autonomous-agent runtimes to model-training systems, video-production software, homelab infrastructure, and business platforms.
 
-*Pune, Maharashtra | February 2023 – Present*  
-As a core member of the SRE team, I architect, deploy, and maintain the edge and backend infrastructure. My role demands a blend of systems engineering, network architecture, and security operations.
+---
 
-#### **1\. Core Infrastructure & Systems Engineering**
+# **Engineering at Scale**
 
-* **In-House WAF Development:** Co-architected and **developed proprietary, in-house Web Application Firewalls (WAF)** to augment vendor solutions. These custom systems provide granular, low-latency threat mitigation specific to high-velocity fintech workloads.  
-* **Distributed Config Synchronization:** Built bespoke internal control plane services that guarantee strict **configuration synchronization** for diverse proxy clusters across geographically distributed Data Centers, effectively eliminating config drift in active-active environments.  
-* **OS & Virtualization:** Deep expertise in managing **Ubuntu Pro** and **Red Hat Enterprise Linux (RHEL)** environments. Experience spans **Bare Metal** deployments, **L1 Hypervisors (KVM)**, and **L2 Systems (QEMU)**.  
-* **Traffic Engineering:** Architecting L4/L7 traffic flow using **NGINX**, **HAProxy**, and **F5 BigIP**.  
-* **Stateful Services:** Ensuring high availability for mission-critical stateful clusters including **Zookeeper**, **Aerospike**, and **Redis**.
+## **PhonePe — SRE-2**
 
-#### **2\. Operational Reliability & Disaster Recovery**
+**February 2023 – Present · Pune, India**
 
-* **Primary On-Call:** Acting as the first line of defense for the entire organization's Edge Infrastructure and Edge InfoSec.  
-* **Disaster Recovery (DR):** Leading comprehensive DR drills to ensure business continuity across multiple active-active Data Centers.  
-* **Observability:** Architecting custom monitoring stacks using **InfluxDB**, **OpenTSDB**, **Prometheus**, and **Grafana** to track the heartbeat of distributed systems.  
-* **Incident Management:** Debugging complex production issues involving network latency, kernel panics, and distributed consensus failures.
+I work on production infrastructure responsible for some of India's highest-volume financial traffic, combining software engineering with reliability, networking, distributed systems, and operational automation.
 
-#### **3\. Strategic Integrations & External Relations**
+### **Proxy Configuration Observability**
 
-For over 2.5 years, I have served as a technical bridge for high-stakes integrations.
+Architected a distributed configuration-observability platform covering **2,000+ NGINX servers**.
 
-* **Banking Partners:** Managing critical infrastructure integrations with major financial institutions like **Yes Bank**, **Axis Bank**, and **ICICI**.  
-* **Telecom Operators:** Coordinating with **Vodafone** and other telecom providers for network reliability and SMS/OTP delivery pipelines.  
-* **Cloud & AI Vendors:** Leading technical relations and integrations with **Cloudflare**, **Akamai**, **AWS**, **Azure**, and **OpenAI**.  
-* **Hybrid Security Strategy:** Collaborating with external WAF providers while simultaneously deploying in-house security layers to mitigate DDoS attacks and secure API endpoints.
+The platform asynchronously collects proxy configurations and host telemetry using **FastAPI, RabbitMQ, and Celery**, and provides:
 
-### **Software Development Intern | IT Ion Tech**
+* SHA-256 deduplicated configuration history
+* Intra-region and cross-region drift detection
+* Fleet-wide configuration search
+* Git-backed configuration discovery
+* Historical configuration inspection
+* Secure multi-file comparison
+* Shareable configuration diffs
+* Slack-based drift alerting
 
-*Remote | January 2022 – July 2022*
+Configuration history is indexed in **Elasticsearch**, with a frontend built using **React, Tailwind CSS, and shadcn/ui**.
 
-* **Distributed Systems:** Led the design and development of a **Distributed Web Scraper** using Java, Hibernate, Selenium, and MySQL.  
-* **Cloud Optimization:** Engineered the system to run on **AWS EC2 Spot Instances**, implementing check-pointing and idempotency to handle instance preemptions, significantly reducing operational costs.  
-* **Architecture:** Translated high-level business requirements into a performant, fault-tolerant system.
+---
 
-### **Corporate Relations Manager | AIESEC**
+### **CDN & DNS Automation Platform**
 
-*Pune | May 2020 – October 2020*
+Architected and developed a **provider-agnostic SRE control plane** for safely managing CDN and DNS infrastructure.
 
-* Initiated and maintained corporate relationships, liaising with external stakeholders to drive partnership opportunities.
+The system provides:
 
-## **🛠️ Extensive Technical Arsenal**
+* Domain validation
+* Approval-gated infrastructure changes
+* Durable execution state
+* Phased deployments
+* Provider audit trails
+* Failure recovery
+* Disaster-recovery configuration
+* Extensible provider contracts
 
-I am a polyglot engineer who believes in using the right tool for the job, whether it's low-level memory management in Rust or high-level AI orchestration in Python.
+Implemented **Cloudflare** as the reference provider, including automation for:
 
-| Domain | Proficiencies |
-| :---- | :---- |
-| **Systems Languages** | **Rust** (High-performance tooling), **C** (Legacy/Kernel), **Golang** (Microservices), **C++** |
-| **Scripting & AI** | **Python** (Automation, AI/ML, Data), **TypeScript/JavaScript** (Frontend/Node), **Java** |
-| **Operating Systems** | **Ubuntu Pro**, **RHEL (Red Hat Enterprise Linux)**, Bare Metal Linux, Debian |
-| **Virtualization** | **KVM** (L1 Hypervisor), **QEMU** (L2 Emulation), **Docker**, **Kubernetes** |
-| **Traffic & Networking** | **NGINX**, **HAProxy**, **F5 BigIP**, **Cloudflare**, **Akamai**, L4/L7 Load Balancing, WAFs |
-| **Distributed Databases** | **Aerospike**, **PostgreSQL**, **Redis**, **MongoDB**, **MariaDB**, **ElasticSearch**, **RabbitMQ**, **Kafka** |
-| **Observability** | **InfluxDB**, **OpenTSDB**, **Prometheus**, **Grafana**, ELK Stack, Custom Bash/Python Monitoring |
-| **AI & ML Frameworks** | **TensorFlow**, **PyTorch**, **LangChain**, **Hugging Face**, **OpenAI API**, **Google Gemini**, **Ollama** |
-| **Web Technologies** | ReactJS, NextJS, Node.js, ExpressJS, Axum (Rust), FastAPI, HTML5, CSS3 |
-| **DevOps & Tools** | Ansible, Terraform, Git, GitHub Actions, Selenium, Keycloak |
+* Zones
+* DNS records
+* Origin pools
+* Load balancers
+* Disaster recovery
 
-## **🧠 AI & Research Portfolio**
+The architecture enables parallel integrations for **Akamai, AWS Route 53, and other providers** without coupling the core platform to individual vendors.
 
-I bridge the gap between Systems Engineering and Artificial Intelligence, focusing on performance optimization and production-grade deployment of Generative AI.
+---
 
-### **🤖 [Aegis Financial Assistant](https://github.com/nkitan/aegis-financial-agent)**
+### **No-Code Operations Workflow Platform**
 
-* **Architecture:** Multi-Agent System using **LangChain** and **Google Gemini**.  
-* **Capabilities:** An intelligent financial management platform that orchestrates multiple AI agents to analyze spending habits.  
-* **Computer Vision:** Implemented advanced **OCR** pipelines to process crumpled, handwritten, and multi-language physical receipts.  
-* **Tech Stack:** Python, FastAPI, Firebase, React Native.
+Designed and built a visual workflow platform that lets engineering teams create operational automation without modifying the core application.
 
-### **📈 [FinanceBud](https://github.com/nkitan/financebud)**
+The platform includes:
 
-* **Performance:** High-performance financial analysis tool engineered for real-time UPI reporting.  
-* **Innovation:** leveraged **MCP (Model Context Protocol)** to create persistent context backends.  
-* **Optimization:** Achieved **60-80% lower latency** through intelligent query caching, connection pooling, and parallel tool call processing.  
-* **Tech Stack:** Python, FastAPI, WebSocket, SQLite, Ollama/OpenAI.
+* **19 composable node types**
+* Versioned workflow DAGs
+* Manual triggers
+* API triggers
+* Scheduled execution
+* Conditional routing
+* Parallel execution
+* Human approval gates
+* Reusable UI panels
+* Workflow result sharing
+* Vault-backed secret management
 
-### **🗣️ [Enhanced Lip Reading (Research)](https://github.com/nkitan/Enhanced-Lip-Reading)**
+The goal is to turn repetitive operational procedures into reusable, governed software.
 
-* **Domain:** Computer Vision & Deep Learning.  
-* **Implementation:** Developed an Automated Lip Reading (ALR) model using **Temporal Convolutional Neural Networks (TCN)** and **ResNet18**.  
-* **Training:** Trained on the massive "Lip Reading in the Wild" (LRW) dataset to parse meaningful text purely from visual lip movement data.  
-* **Tech Stack:** Python, PyTorch, Docker, Django.
+---
 
-## **⚡ Systems & Software Projects**
+### **Durable Workflow Runtime**
 
-### **🦀 [Crabfull](https://github.com/nkitan/crabfull)**
+Built a horizontally scalable workflow execution engine backed entirely by **PostgreSQL**.
 
-* **Language:** Rust  
-* **Description:** A high-performance log viewer designed to handle massive log files with speed and memory safety, demonstrating the capabilities of Rust in system tooling.
+The runtime supports:
 
-### **🖼️ [Autowall](https://github.com/nkitan/autowall)**
+* Multi-process workers
+* Durable queues
+* Immutable workflow versions
+* Pause/resume
+* Crash recovery
+* Concurrent execution
+* Persistent execution state
 
-* **Language:** Rust  
-* **Description:** A lightweight, resource-efficient daemon for Windows that automates wallpaper management.
+The architecture removes the requirement for a separate **Redis or Celery broker** while retaining durable asynchronous execution.
 
-### **📄 [Diffie](https://github.com/nkitan/diffie)**
+---
 
-* **Tech:** Web Stack  
-* **Description:** A "File Diff Viewer as a Service" allowing users to visualize code changes seamlessly in the browser.
+### **AI-Assisted Operations**
 
-### **📝 [Muid](https://github.com/nkitan/muid)**
+Built an internal **on-call copilot** for infrastructure investigation.
 
-* **Tech:** Frontend  
-* **Description:** A Markdown WYSIWYG editor built for developers who need real-time preview and editing capabilities.
+The system asynchronously ingests engineering knowledge from **Confluence and Jira** and exposes operational tools capable of querying:
 
-## **🎓 Education & Certifications**
+* InfluxDB telemetry
+* CDN telemetry
+* Proxy configuration state
+* Configuration drift information
 
-### **Professional Certificate in Generative AI and Machine Learning**
+I also exposed internal infrastructure capabilities through **MCP tools** and created reusable AI skills capable of generating operational workflows.
 
-**Indian Institute of Technology (IIT), Roorkee** | *June 2024 – December 2024*
+The objective is not merely conversational AI—it is giving models safe, structured access to real operational systems.
 
-* **Core Modules:** Generative AI, Large Language Models (LLMs), Deep Learning, Natural Language Processing (NLP), Computer Vision, Prompt Engineering.  
-* **Capstone:** Built end-to-end AI applications using RAG and Agentic workflows.
+---
 
-### **B.Tech in Computer Science and Engineering**
+### **Production Reliability**
 
-**Symbiosis Institute of Technology, Pune** | *June 2019 – May 2023*
+Alongside software development, I own production responsibilities around edge traffic infrastructure, including:
 
-* **Relevant Coursework:** Deep Learning, Compiler Construction, Distributed Systems, Data Warehousing & Mining, Computer Organization, Networking, Theory of Computation.
+* Incident response
+* SLA/SLO-driven reliability
+* Traffic management
+* Performance optimization
+* Disaster recovery
+* Configuration management
+* Observability
+* Capacity and failure analysis
+* Operational automation
 
-## **📢 Philosophy**
+---
 
-*"Reliability is not an option; it's the baseline. Whether managing a billion-dollar fintech pipeline or training a neural network, the goal is the same: Build systems that work, scale, and endure."*
+# **Technical Stack**
+
+| Area                          | Technologies                                                                                                         |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Languages**                 | Python, Rust, C, C++, Java, TypeScript, JavaScript, SQL, Bash/Shell                                                  |
+| **Systems**                   | Linux, systemd, Docker, Podman, QEMU/KVM, ARM systems                                                                |
+| **Networking & Edge**         | NGINX, Angie, HAProxy, Traffic Server, BGP, TCP/IP, L4/L7 networking, DNS, TLS, WAFs, rate limiting, DDoS mitigation |
+| **Cloud & CDN**               | AWS, Azure, GCP, Cloudflare, Akamai, Route 53, on-premises infrastructure                                            |
+| **Observability**             | Prometheus, Grafana, Loki, InfluxDB, ELK, OpenTelemetry, Jaeger, ClickHouse                                          |
+| **Backend**                   | FastAPI, Axum, NestJS, Next.js, Node.js, Express.js, WebSockets, SSE                                                 |
+| **Databases**                 | PostgreSQL, MySQL, SQLite, ClickHouse, Aerospike, Redis, Elasticsearch, Neo4j                                        |
+| **Messaging & Queues**        | RabbitMQ, Celery, BullMQ, PostgreSQL-backed durable queues                                                           |
+| **AI / ML**                   | PyTorch, TensorFlow, ONNX Runtime, LangGraph, LangChain, LiteLLM, Transformers.js                                    |
+| **LLM Systems**               | RAG, MCP, tool calling, autonomous agents, multi-agent systems, embeddings, hybrid retrieval, local inference        |
+| **Model Optimization**        | Quantization, QAT, speculative decoding, KV caching, MTP, MoE, pruning, distillation                                 |
+| **Frontend**                  | React, Next.js, Tailwind CSS, shadcn/ui, Radix UI, React Flow, Zustand                                               |
+| **Infrastructure Automation** | Ansible, SaltStack, GitHub Actions, CI/CD, Docker Compose, Podman Compose                                            |
+| **Security**                  | Vault KV v2, OAuth 2.0, RBAC, CSRF protection, secrets isolation, SSRF mitigation, approval workflows                |
+
+---
+
+# **AI Engineering**
+
+I am particularly interested in building **AI systems that can actually perform useful work** rather than limiting LLMs to conversational interfaces.
+
+My work focuses on:
+
+* Autonomous agent runtimes
+* Multi-agent orchestration
+* Human-in-the-loop systems
+* Tool calling
+* Model Context Protocol
+* Retrieval-Augmented Generation
+* Evidence-grounded generation
+* Long-term agent memory
+* Model routing
+* Local inference
+* Browser-native inference
+* Workflow generation
+* Agent sandboxing
+* Approval-gated actions
+* Model training and optimization
+
+I frequently experiment with both hosted and local models and build systems around **OpenAI-compatible APIs, llama.cpp, Ollama, LangGraph, FastMCP, WebGPU, and WASM**.
+
+---
+
+# **Selected Projects**
+
+## **🤖 agentd**
+
+A **local-first autonomous-agent runtime** designed to turn incoming requests into governed, executable work.
+
+Requests can arrive through:
+
+* Chat
+* API
+* CLI
+* Web
+* Desktop
+
+The runtime can select an appropriate model, recall relevant long-term memory, execute LangGraph tool loops, and decompose complex tasks into parallel subagents.
+
+Safety-critical operations are approval-gated, while generated code executes inside restricted containers.
+
+Its autopilot can also ask a model to generate a bounded workflow, validate that workflow, repair invalid plans, and execute the resulting graph.
+
+---
+
+## **🧠 agent-orchestrator**
+
+A local-first platform for managing fleets of AI agents through a **tmux-style terminal interface and web UI**.
+
+Features include:
+
+* Remote agent management
+* Workflow scheduling
+* Token-aware model routing
+* Usage tracking
+* Multi-agent coordination
+* Centralized execution visibility
+
+---
+
+## **🏢 ai-company**
+
+A local-first, multi-tenant system that converts an objective and supporting material into governed deliverables.
+
+The platform can:
+
+1. Plan research
+2. Collect web and uploaded evidence
+3. Delegate tasks to specialized agents
+4. Fact-check intermediate work
+5. Synthesize final outputs
+6. Generate landing pages or images
+7. Stream the entire execution process to a dashboard
+
+Its runtime incorporates:
+
+* Tenant isolation
+* Budgets
+* Audit events
+* Approval gates
+* Evidence provenance
+
+Governance is implemented in the execution system itself rather than relying solely on prompts.
+
+---
+
+## **🎬 LAIVGA**
+
+A **local-first, evidence-bound AI video production studio**.
+
+The platform manages the complete production lifecycle:
+
+* Brief confirmation
+* Research
+* Evidence-backed scripts
+* Storyboards
+* Generated/imported media
+* Asset review
+* Audio layers
+* Frame-accurate editing
+* FFmpeg rendering
+* Publication packages
+* NLE interchange
+* Portable `.laivga` project archives
+
+SQLite acts as the authoritative project state, while assets are content-addressed to maintain provenance.
+
+A core design principle is deterministic behavior: the application does not silently switch models or workflows when something fails.
+
+---
+
+## **🧪 self-model**
+
+A sequence of experiments in building and validating **local language-model training systems**.
+
+The mature training pipeline supports:
+
+* Small-model training
+* Exact evaluation verifiers
+* Bounded improvement cycles
+* Sentinel rollback
+* Live browser training visualization
+* Deterministic dataset lineage
+* Data prefetching
+* Multiple optimizer strategies
+* Crash recovery
+* Distributed training
+* Hardware telemetry
+* Quantization-aware training
+* Pruning
+* Knowledge distillation
+* Inference optimization
+
+Performance experiments have been conducted on an **RTX 4070 Laptop GPU**, with measurements reported alongside workload details.
+
+---
+
+## **🦙 [LLaMa Manager](https://github.com/nkitan/llama-manager)**
+
+A local AI model manager focused on organizing and running models from the same model family.
+
+Features include:
+
+* Structured model storage
+* Model downloading
+* llama.cpp integration
+* llama.cpp TurboQuant support
+* Runtime parameter optimization
+* Integrated AI agent functionality
+
+---
+
+## **🖥️ podlab**
+
+A reproducible infrastructure platform designed to turn a low-power **ARM single-board computer** into a capable homelab.
+
+A modular installer handles:
+
+* Host hardening
+* Networking
+* Storage
+* Podman installation
+* Rootful LAN infrastructure
+* Rootless application services
+* Boot automation
+* Operations tooling
+
+A compact Rust API and web interface expose controls for:
+
+* Containers
+* Pods
+* Files
+* Schedulers
+* Knowledge bases
+* Calendars
+* Kanban boards
+* System administration
+* AI agents
+
+---
+
+## **🏢 CRUMB**
+
+A multi-tenant, AI-native business operating platform in the **Salesforce / Zoho / Odoo** category.
+
+It combines:
+
+* CRM
+* Work management
+* Inventory
+* Invoicing
+* HR and payroll
+* Analytics
+* Marketing automation
+* Social automation
+* Company knowledge
+* Cross-domain workflows
+
+Its AI agent executes operations **as the current user**, meaning every action passes through normal RBAC controls.
+
+Sensitive operations support:
+
+* Preview-before-execution
+* Human approvals
+* PII redaction
+* Tenant-level AI kill switches
+* Platform-wide AI kill switches
+
+---
+
+## **🎙️ [FreeVoiceGen](https://freevoicegen.com)**
+
+Browser-native voice generation using **WebGPU and WASM**, allowing compatible models to execute locally without requiring traditional server-side inference.
+
+---
+
+## **💬 [TheFreeGPT](https://thefreegpt.com)**
+
+Browser-based LLM execution using **WebGPU/WASM**, exploring client-side inference as an alternative to centralized inference APIs.
+
+---
+
+## **⚡ [WebGPUCheck](https://webgpucheck.com)**
+
+A lightweight utility for detecting and inspecting browser **WebGPU support**.
+
+---
+
+## **☀️ [Solaris](https://github.com/nkitan/Solaris)**
+
+A GNOME desktop utility for theme management and automatic dark/light mode scheduling.
+
+Built around native Linux desktop technologies and designed to integrate cleanly with the GNOME environment.
+
+---
+
+# **Earlier Experience**
+
+## **IT Ion Tech — Software Development Intern**
+
+**January 2022 – July 2022 · Remote**
+
+Led the design and development of a **distributed web scraper** using:
+
+* Java
+* Hibernate
+* Selenium
+* MySQL
+* AWS
+
+The system ran on **EC2 Spot Instances** and was designed around idempotent processing so workloads could recover from instance preemption.
+
+The resulting architecture reduced infrastructure cost while retaining fault tolerance and operational simplicity.
+
+---
+
+# **Education**
+
+### **Professional Certificate Program in Generative AI & Machine Learning**
+
+**Indian Institute of Technology (IIT), Roorkee**
+*June 2024 – December 2024*
+
+Focused on modern Generative AI and machine-learning systems, including deep learning, LLMs, NLP, computer vision, and production AI architectures.
+
+### **B.Tech — Computer Science & Engineering**
+
+**Symbiosis Institute of Technology, Pune**
+*June 2019 – May 2023*
+
+Relevant coursework included:
+
+* Deep Learning
+* Computer Networks
+* Data Structures & Algorithms
+* Computer Organization
+* Compiler Construction
+* Python Programming
+
+---
+
+# **What I'm Interested In**
+
+I enjoy problems where **software engineering, infrastructure, and AI intersect**.
+
+In particular:
+
+**Distributed Systems** · **Systems Programming** · **SRE** · **AI Agents** · **LLM Infrastructure** · **Local AI** · **Observability** · **Networking** · **Developer Tooling** · **Workflow Engines** · **Model Optimization** · **Human-in-the-Loop Automation**
+
+---
+
+## **Engineering Philosophy**
+
+> **Build systems that are observable, recoverable, understandable, and difficult to misuse.**
+
+Reliability is more than uptime. A system should make failures visible, recover predictably, preserve enough state to explain what happened, and remain operable by humans when its abstractions inevitably break.
+
+The same principle applies to AI systems: autonomy is useful only when paired with **evidence, observability, bounded execution, and human control**.

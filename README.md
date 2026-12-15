@@ -480,3 +480,7 @@ In particular:
 Reliability is more than uptime. A system should make failures visible, recover predictably, preserve enough state to explain what happened, and remain operable by humans when its abstractions inevitably break.
 
 The same principle applies to AI systems: autonomy is useful only when paired with **evidence, observability, bounded execution, and human control**.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

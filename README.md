@@ -207,6 +207,11 @@ I frequently experiment with both hosted and local models and build systems arou
 
 # **Selected Projects**
 
+Projects with links point at public repositories or live deployments; the
+remaining projects have no public repository link.
+
+---
+
 ## **🤖 agentd**
 
 A **local-first autonomous-agent runtime** designed to turn incoming requests into governed, executable work.
